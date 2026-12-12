@@ -1,47 +1,110 @@
 [
   {
-    "source": "TechRepublic",
-    "date": "4 Jun 2026",
-    "tag": "privacy",
-    "tagLabel": "Privacy",
-    "headline": "AI Toys Reach Children Before Privacy and Safety Rules Catch Up",
-    "summary": "AI-powered toys are reaching children faster than privacy and safety regulation can keep up, this analysis warns.",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UWk5dnc3UXY3TTlTTXVkSERXWkRBYnNVdmFMODZVdi12SHZUMlN2Yk0zbXFwdW5Ed0xITnV3dlFYd3NtaERwZWRMM0x5MWNuQUpFUTZYeUh0R3FIX3RZb2VNVG55d3c0SjJ4OWZqcGRydw?oc=5"
-  },
-  {
-    "source": "BBC",
-    "date": "13 Mar 2026",
+    "source": "NBC News",
+    "date": "1 week ago",
     "tag": "research",
     "tagLabel": "Research",
-    "headline": "AI toys for young children need tighter rules, researchers warn",
-    "summary": "Researchers call for tighter rules on AI toys aimed at young children, citing safety and developmental concerns.",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1McmV0dDNleXFOQ3ctaVRKZkhQS3ptc3A0dUZ5LWFvM0hmTU9GNFU3blRDSmFyN2VFZnFub1puaVZaT3VVNkVGdS00WXJjd2k0UEx2bHdERjZzUQ?oc=5"
+    "headline": "Amazon removes AI toys and tightens rules after NBC News finds disturbing responses",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOVk9VZnhYRVh3RkdXVkdCWE8zQzlfTWphWHZjX0JNNHZfZXItUVktUURaWUluM0pCVDM2YUhnU0F1U19hUFBXSXk0WkNOb1JiXzNuazlwa3FSdGhjakxIeFQ3Nm9RQk40SXotWmQwYk5DWVpldzE0Q3hkcDBwc…",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVk9VZnhYRVh3RkdXVkdCWE8zQzlfTWphWHZjX0JNNHZfZXItUVktUURaWUluM0pCVDM2YUhnU0F1U19hUFBXSXk0WkNOb1JiXzNuazlwa3FSdGhjakxIeFQ3Nm9RQk40SXotWmQwYk5DWVpldzE0Q3hkcDBwc1BKQy1lRmw3cHd4ZFVIZ1F5NWc2Z2t0RndyUQ?oc=5"
   },
   {
-    "source": "WIRED",
-    "date": "8 May 2026",
+    "source": "Marketplace.org",
+    "date": "3 days ago",
+    "tag": "research",
+    "tagLabel": "Research",
+    "headline": "Some AI toys may be unsafe for kids, report finds",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFBzNDdmd2NKSVF2ZDE2dDdPWUJTSkVycE5aYWhiNGJtWTNXQUZBOXVBNUVzWV91Y3JrcnQyWkluMi1XdlRuMnpTaElNNzhOSWtCOHRKSWhGRXhhLXk2ZzQ4MHR3MVdoTVFBay1RVGlTS3h3dHllVWxrRDFDR…",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFBzNDdmd2NKSVF2ZDE2dDdPWUJTSkVycE5aYWhiNGJtWTNXQUZBOXVBNUVzWV91Y3JrcnQyWkluMi1XdlRuMnpTaElNNzhOSWtCOHRKSWhGRXhhLXk2ZzQ4MHR3MVdoTVFBay1RVGlTS3h3dHllVWxrRDFDR0hFQ3FobEt0UV9NaFB6Q2N1U2VUSmZzX1doakJlNA?oc=5"
+  },
+  {
+    "source": "YPR",
+    "date": "1 week ago",
     "tag": "",
     "tagLabel": "Industry",
-    "headline": "The New Wild West of AI Kids’ Toys",
-    "summary": "A look at the largely unregulated, fast-moving market for AI-powered children’s toys.",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mMFppM1QxRUN6b3JCN3dVNWEwTlBGNmtUX01yRnU5Vm9maUVnVElad0FOMlhJOENIcG1XQTlFbjRKQWt4Y051d1NtRi1zNXJHZUFENVZYQkxtZ0JseDhaZFR4SWExa0RGZXZjWmtQWQ?oc=5"
+    "headline": "Parents warned to avoid risky AI toys",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGd0eDJ2bHlWT3JuUUg3dHdmT1pwWi1Obm4yZFo3NWl0RlBxSWlWVHhwUVNNdm1maTVVYV9GdFdtdGRHYlFmdmZpSlBnMVB5SGhMWWRHZTJqc3d0RHlveXE1YU5aLWVSQTJRMlZIVWtvblBpeVJ0b2Nrd2ZLS…",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGd0eDJ2bHlWT3JuUUg3dHdmT1pwWi1Obm4yZFo3NWl0RlBxSWlWVHhwUVNNdm1maTVVYV9GdFdtdGRHYlFmdmZpSlBnMVB5SGhMWWRHZTJqc3d0RHlveXE1YU5aLWVSQTJRMlZIVWtvblBpeVJ0b2Nrd2ZLSW5jTlBIazNsUDM1V21VcWtBcw?oc=5"
   },
   {
-    "source": "Business Insider",
-    "date": "4 Jun 2026",
-    "tag": "research",
-    "tagLabel": "Research",
-    "headline": "AI toys could weaken kids' bond with their parents, 'The Anxious Generation' author says",
-    "summary": "“The Anxious Generation” author warns that AI companion toys could weaken children’s bonds with their parents.",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWF2QTVwZzlrS1lndTZJY3I4T090S0hVRUtwcmtaeDhqcVJYUnVZRWNBdkg1Skw0WW13aXgtQUxlN184ZWxsQVJKZjZORFdRZ0syUHpuWXFPMFF6VGhNQS13d1E1dk04N2RjekZabGxjTHlTX2FPZ19vQVN3ZDR6aDJMZ3JFMC1uMGxTLU5lVEd0Q29MbVV4VnJ4eVdsVlBRN0hrZ2F3?oc=5"
+    "source": "EdSurge",
+    "date": "3 days ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMktMemY1b05Qa0NXVHdsU1g5U1pOZmdjOVdRT3RhYzVpOS1KZ3UydzFuLTU4cGZEV1ZIVTFrZkprcW1oY1BCaXhya2pkVXE2S0hPdXcxVFl4T083ckpob0dKLW11V0JOYk9RM0NEWGlYYVQ1UGEzMHVWYmxfZ…",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMktMemY1b05Qa0NXVHdsU1g5U1pOZmdjOVdRT3RhYzVpOS1KZ3UydzFuLTU4cGZEV1ZIVTFrZkprcW1oY1BCaXhya2pkVXE2S0hPdXcxVFl4T083ckpob0dKLW11V0JOYk9RM0NEWGlYYVQ1UGEzMHVWYmxfZ3pESWtGak9tNFppQ09ROU93dFlQTjJIUHJFel9EZXFIR1Z6MXFSMUtLWGRRNE45dTJ2MGdqS3h4ZnZC?oc=5"
   },
   {
-    "source": "The Conversation",
-    "date": "3 Jun 2026",
-    "tag": "research",
-    "tagLabel": "Research",
-    "headline": "Chatbot teddies for three-year-olds? Why AI toys are risky for kids",
-    "summary": "Experts question whether chatbot-powered teddies are appropriate for children as young as three.",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZktSMFQxSEpWMmU0X3IwNXpyb0h6bmJEajJHNFpiMGhHRWtUVEI3NEV3N2RvYTVMN245WDJpN3BjYkF0di1rWlY2VF9TUV93ZjFaa0R3a285QTRsczBWaW1rOHIydmt4RlFUTEdCZUduQzRGNmxEWG12bWtaUkpoWEEwQkx0UDJoblU4ME15aHVOX1Bxal9xMXRGQ1lJcm1KT0hn?oc=5"
+    "source": "Ars Technica",
+    "date": "1 week ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG95M3FjZmtyajBVQTY2Q3lpdmVVdHdtYml3UF9ZNkZwX3c2c3NVdnZOZHRTR3E3X1Y3MkFpdWhMTW1SRkZ2eHJwcm1NM3FzaTZsVjhscEotNjg2Yk5xc0tkQldZSnloWE5Ka2pVSTU4RUc2Zmp4dVdnRm4yN…",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG95M3FjZmtyajBVQTY2Q3lpdmVVdHdtYml3UF9ZNkZwX3c2c3NVdnZOZHRTR3E3X1Y3MkFpdWhMTW1SRkZ2eHJwcm1NM3FzaTZsVjhscEotNjg2Yk5xc0tkQldZSnloWE5Ka2pVSTU4RUc2Zmp4dVdnRm4yNWNUaUk5ZTFIVWhGYVJ4T1IwLVBxcmFKdm16NzBjRXhKOFhERlh0Z2YzNkhtejROaWVn?oc=5"
+  },
+  {
+    "source": "American Psychological Association (APA)",
+    "date": "1 week ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "Navigating AI toys for families",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXBPdHlFazFMRnEyUzAxazk2Wm9nRGYzdXh1UjdaOWZKRHlPRlhBbkdIdGVyWjdsTFd5ODJEamsxX2NlU25vZDlTckc3X2RDOUp3TnItMTNYTEVnTG83ZmhVcDV3cW9FOFJZWHZIRXJaSVIzOHA5SlRRVFc4M…",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXBPdHlFazFMRnEyUzAxazk2Wm9nRGYzdXh1UjdaOWZKRHlPRlhBbkdIdGVyWjdsTFd5ODJEamsxX2NlU25vZDlTckc3X2RDOUp3TnItMTNYTEVnTG83ZmhVcDV3cW9FOFJZWHZIRXJaSVIzOHA5SlRRVFc4MXdNc2Z5S1ZkaVJDMW5FNGdXMHllblVlZ1otdWZoMA?oc=5"
+  },
+  {
+    "source": "Transparency Coalition",
+    "date": "1 week ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "Amazon removes dangerous AI toys from its website, demands pre-market safety testing",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZEcmpySjBiNmFaY3hxS3BRQ2hfOThRZXQwZ2t5UnpUNkpJVmVrVGdNNFlPUzlXTVIyUXF3ZEtzY3JrX1kzZkRVWm1kUFZSeENZRGVYRW9Id2VuMUUxTDdEX3Zma0lhazM0SDhwSm5LVGY0TndEWnBHemJuQ…",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZEcmpySjBiNmFaY3hxS3BRQ2hfOThRZXQwZ2t5UnpUNkpJVmVrVGdNNFlPUzlXTVIyUXF3ZEtzY3JrX1kzZkRVWm1kUFZSeENZRGVYRW9Id2VuMUUxTDdEX3Zma0lhazM0SDhwSm5LVGY0TndEWnBHemJuQnNFdEg3WUVDSjM5YWRoTWdvcDBzbnBVT216cVRlSDc4dk0xeWpmWXRTeldlUk1KVzhrZGlFM29oQllkdklN?oc=5"
+  },
+  {
+    "source": "Los Angeles Times",
+    "date": "6 days ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2ZtVl9WcTRwUnFkckxmMU9LaFk1dUZWOWROUjlSekNOOUc4bWNwa0dtbS1SRHhSUU8yMlN4TG5SRXQtS21QTWJ3bUlwNUhncVhBaEhlWUVxd2xoSThuTWpXalFWdVU2R3Q3cm43XzdGZVVvOTB3Q1llSEg4a…",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2ZtVl9WcTRwUnFkckxmMU9LaFk1dUZWOWROUjlSekNOOUc4bWNwa0dtbS1SRHhSUU8yMlN4TG5SRXQtS21QTWJ3bUlwNUhncVhBaEhlWUVxd2xoSThuTWpXalFWdVU2R3Q3cm43XzdGZVVvOTB3Q1llSEg4aC13ZUpn?oc=5"
+  },
+  {
+    "source": "Mashable",
+    "date": "3 days ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "Amazon removes AI toys after outcry over safety",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcDhFXzJQeVRlVG1Jc3Jzd3RmVEdfaGV4NnhxM2t3dlpIV25IcHNYNUJDeDBTR2l0eWluRXJDT3hoNUJFR2szMEJwZUNVRkg5czBSWHdhVnA1em5z?oc=5\" target=\"_blank\">Amazon removes AI toys…",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcDhFXzJQeVRlVG1Jc3Jzd3RmVEdfaGV4NnhxM2t3dlpIV25IcHNYNUJDeDBTR2l0eWluRXJDT3hoNUJFR2szMEJwZUNVRkg5czBSWHdhVnA1em5z?oc=5"
+  },
+  {
+    "source": "WZZM13.com",
+    "date": "today",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "AI toys that talk back are testing what parents will put under the tree",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxQSTVSakh1LVEtQU1jUW92R3ZQUFhpZFNubXhUSnNsTzlDcXRSQXpKTjVYWldkSlNLYjBZZy1HVWduaHR3NGFvay05X3RmYVR0RlZMaWJqcV9LbWYtTXdpVDdudG56U3F0d05iSUNkd0UwaWlqemRlM2xNU2h1X…",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSTVSakh1LVEtQU1jUW92R3ZQUFhpZFNubXhUSnNsTzlDcXRSQXpKTjVYWldkSlNLYjBZZy1HVWduaHR3NGFvay05X3RmYVR0RlZMaWJqcV9LbWYtTXdpVDdudG56U3F0d05iSUNkd0UwaWlqemRlM2xNU2h1X01tQWUzNmluaFFUMEJwUHNqbDFIYmJXS1VRQ3JsYUVwNUk5aEVHTVpyaWtiZXRRQ3g3R3NQdDJBNzFzOEJENWJXUl9vVURvMnpIUTh1ME1oeHo3YkVGSnBSaFI2bUxaYjJmYm01UlFQaXByS1BwWjhLWjc3NDFNUmJFa0JpV3RWRV9wLXFGQg?oc=5"
+  },
+  {
+    "source": "The New York Times",
+    "date": "6 days ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ON0pxYjRHMkZoajRrQ2wwNU44S0dTWTU0VGZjOVFhZXI3Zm5MQnFXM2dyQzBpS1RyVEU2dmF0cFRXb0VKRi1SSE9sRTZuWnFocGoxdWpmc2p1Uy0wVWZCdEJNRlZZX3lZWGhPZHB5a0Zha2RRMEY4RE1R?oc=5…",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ON0pxYjRHMkZoajRrQ2wwNU44S0dTWTU0VGZjOVFhZXI3Zm5MQnFXM2dyQzBpS1RyVEU2dmF0cFRXb0VKRi1SSE9sRTZuWnFocGoxdWpmc2p1Uy0wVWZCdEJNRlZZX3lZWGhPZHB5a0Zha2RRMEY4RE1R?oc=5"
+  },
+  {
+    "source": "CNET",
+    "date": "1 week ago",
+    "tag": "",
+    "tagLabel": "Industry",
+    "headline": "Amazon Pulls AI Toy Listings Over Safety Concerns",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE01MzdGU3FRTllWVm5IMWRYbjZzX2swZkdPLVBIc1hxb0ZOeGtUZ0Job1RPZGE5SlBBQlRJakRhYkgzSXM3ZVpVOFVqeGR1QjNrVS1tQ05NeE5UWG54M1RIeG5BVWNPVGxZMU82OUVuR3NwZjQ?oc=5\" target=…",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01MzdGU3FRTllWVm5IMWRYbjZzX2swZkdPLVBIc1hxb0ZOeGtUZ0Job1RPZGE5SlBBQlRJakRhYkgzSXM3ZVpVOFVqeGR1QjNrVS1tQ05NeE5UWG54M1RIeG5BVWNPVGxZMU82OUVuR3NwZjQ?oc=5"
   }
 ]
